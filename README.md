@@ -10,7 +10,7 @@
 
 - 📫 How to reach me [Mail](mailto:sbjunaid14@gmail.com).
 
-- 📄 Know about my experiences [LinkedIn](https://www.linkedin.com/in/sayed-bakhtiar-junaid-10a18320a/) .
+- 📄 Know about my experiences [LinkedIn]() .
 
 - ⚡ Fun fact -- **Coding and relationships both require commitment—skip that, and you’ll end up with broken branches or broken hearts.** 
 
